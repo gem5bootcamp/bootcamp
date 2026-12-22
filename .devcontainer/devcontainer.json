@@ -35,6 +35,5 @@
         "ghcr.io/devcontainers-contrib/features/vscode-cli:1": {},
         "ghcr.io/devcontainers/features/sshd:1": { "version": "latest" }
     },
-    "onCreateCommand": "./.devcontainer/on_create.sh",
-    "postStartCommand": "./.devcontainer/post_start.sh"
+    "onCreateCommand": "./.devcontainer/on_create.sh"
 }

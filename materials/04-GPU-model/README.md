@@ -1,3 +1,16 @@
+## Prepare the full-system GPU exercise
+
+From the bootcamp repository root, run:
+
+```sh
+./materials/04-GPU-model/setup.sh
+```
+
+The first run downloads the 11.58 GB compressed disk image and the kernel.
+Keep the compressed image in the workspace so a rebuilt container can reuse
+it. The exercise expands the writable image under `$TMPDIR` (normally
+`/tmp`); allow 55 GiB there. Run setup again if temporary storage is cleared.
+
 ## Note on running GPU FS
 
 You need not use docker to run simulations in GPUFS mode. We will be simulating AMD's latest GPU, MI200, in FS mode.

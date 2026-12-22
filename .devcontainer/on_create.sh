@@ -21,14 +21,4 @@ popd # gem5
 
 gem5 pre-download-resources.py
 
-exit 0; # disable the rest of the script
-
-docker pull ghcr.io/gem5/gcn-gpu:v24-0
-
-wget http://dist.gem5.org/dist/v24-0/test-progs/square/square
-
-wget https://storage.googleapis.com/dist.gem5.org/dist/v24-0/gpu-fs/kernel/vmlinux-gpu-ml-isca
-
-# Note: this unzips to 55 GB so must in on /tmp.
-# See post_start.sh where it is unzipped each time the devcontainer starts
-wget https://storage.googleapis.com/dist.gem5.org/dist/v24-0/gpu-fs/diskimage/x86-ubuntu-gpu-ml-isca.gz
+exit 0
